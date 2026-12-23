@@ -1,2 +1,5 @@
-# codeaibc-agha369-boutique
-boutique by Muhammad Masna
+# boutique
+
+Built by **Muhammad Masna** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/agha369/boutique/
